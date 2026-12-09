@@ -1,0 +1,105 @@
+{
+  "Meta": {
+    "homeTitle": "Computer Engineering Association — University of Tabriz",
+    "homeDescription": "Official website of the Computer Engineering Association (CEA) at the University of Tabriz: news, events, webinars, seminars and training courses. Register and join our community.",
+    "notFoundTitle": "Page not found",
+    "eventsTitle": "Events | Computer Engineering Association",
+    "eventsDescription": "Events page of the Computer Engineering Association at the University of Tabriz. Details about upcoming academic events, workshops and programs will be published here."
+  },
+  "Common": {
+    "brand": "Computer Engineering Association",
+    "university": "University of Tabriz",
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "switchTo": "فارسی",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "backHome": "Back to home"
+  },
+  "Nav": {
+    "about": "About",
+    "activities": "Activities",
+    "join": "Join",
+    "events": "Events",
+    "eventsComingSoon": "Coming soon",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "badge": "Faculty of Electrical & Computer Engineering",
+    "title": "Computer Engineering Association",
+    "subtitle": "University of Tabriz",
+    "description": "A place to learn, network and build the future. Follow our webinars, seminars and training courses, and become part of our community.",
+    "ctaJoin": "Join the association",
+    "ctaTelegram": "Telegram channel",
+    "orbit": {
+      "a": "Webinars",
+      "b": "Seminars",
+      "c": "Courses",
+      "d": "Events"
+    }
+  },
+  "About": {
+    "title": "Who we are",
+    "text": "The Computer Engineering Association of the Faculty of Electrical and Computer Engineering, University of Tabriz, is a student-run organization that supports computer science students through scientific and educational events.",
+    "stats": {
+      "events": "Events & webinars",
+      "members": "Followers",
+      "courses": "Training courses"
+    }
+  },
+  "Activities": {
+    "title": "What we do",
+    "subtitle": "From webinars and seminars to hands-on courses — everything you need to grow professionally.",
+    "items": {
+      "webinars": {
+        "title": "Webinars & seminars",
+        "text": "Talks and seminars with professors and industry professionals."
+      },
+      "courses": {
+        "title": "Training courses",
+        "text": "Practical workshops and courses on programming and technology."
+      },
+      "news": {
+        "title": "News & events",
+        "text": "The latest faculty news, competitions and student opportunities."
+      },
+      "community": {
+        "title": "Student community",
+        "text": "A space for collaboration, team projects and meeting fellow students."
+      }
+    }
+  },
+  "Join": {
+    "title": "Join our community",
+    "subtitle": "Use any of the channels below to become a member and get our updates.",
+    "register": {
+      "title": "Register with the association",
+      "text": "Visit the association website to become a member and join us.",
+      "cta": "ceatabriz.ir"
+    },
+    "telegram": {
+      "title": "Association Telegram channel",
+      "text": "Subscribe to our channel for news, events and educational content.",
+      "cta": "@CEA_TBZ"
+    },
+    "instagram": {
+      "title": "Instagram",
+      "text": "See photos and highlights from our events and courses on Instagram.",
+      "cta": "cea_tbz"
+    }
+  },
+  "Footer": {
+    "rights": "All rights reserved by the Computer Engineering Association, University of Tabriz.",
+    "followUs": "Follow us"
+  },
+  "NotFound": {
+    "title": "We couldn't find that page",
+    "text": "The address may be wrong or the page may have moved."
+  },
+  "Gallery": {
+    "title": "Our Faculty",
+    "subtitle": "A look at the Faculty of Electrical and Computer Engineering, where our events take place.",
+    "credits": "Photo credits:",
+    "photos": {}
+  }
+}

@@ -1,0 +1,2 @@
+npx lint-staged
+npx prettier --check . || { echo "Prettier check failed: run npm run format"; exit 1; }
